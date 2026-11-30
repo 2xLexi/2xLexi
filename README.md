@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=2xLexi&theme=dark&background=0d111700&border=fa8072&ring=fa8072&fire=fa8072&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=fa8072&sideLabels=c9d1d9&dates=8b949e&hide_border=false&border_radius=16" alt="Contribution streak">
+<img src="assets/card.svg" alt="2xLexi: Full-Stack Developer · Builder" width="720">
 
 <br><br>
 
