@@ -9,7 +9,7 @@ Private ones are included only when the token belongs to the account owner and
 import base64, datetime, json, pathlib, subprocess, sys
 
 LOGIN = "2xLexi"
-DISCORD = "2xLexiiii"
+DISCORD = "2xLexi"  # display name; the username to add is 2xLexiiii, reachable through the profile link
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LOGO = ROOT / "assets" / "warpaith-logo-small.png"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"

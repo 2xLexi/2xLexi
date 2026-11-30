@@ -6,6 +6,6 @@
 </picture>
 
 <a href="https://github.com/2xLexi"><img src="https://img.shields.io/badge/GitHub-2xLexi-fa8072?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-<img src="https://img.shields.io/badge/Discord-2xLexiiii-fa8072?style=flat-square&logo=discord&logoColor=white" alt="Discord">
+<a href="https://discord.com/users/242117422939635716"><img src="https://img.shields.io/badge/Discord-Add%20me-fa8072?style=flat-square&logo=discord&logoColor=white" alt="Add me on Discord"></a>
 
 </div>
