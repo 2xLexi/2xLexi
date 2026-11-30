@@ -10,6 +10,10 @@
 
 <img src="assets/card.svg" alt="2xLexi: Full-Stack Developer · Builder" width="720">
 
+<br>
+
+<img src="assets/warpaith.svg" alt="Main project: Warpaith Software" width="720">
+
 <br><br>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,py,lua,js,nextjs,nodejs,postgres,vercel,git&theme=dark" alt="Stack">
