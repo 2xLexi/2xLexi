@@ -8,11 +8,7 @@
 
 <br>
 
-<img src="assets/card-terminal.svg?v=2" alt="2xLexi: Full-Stack Developer · Builder" width="720">
-
-<br>
-
-<img src="assets/warpaith-project.svg" alt="Main project: Warpaith Software" width="720">
+<img src="assets/profile-card.svg" alt="2xLexi: Full-Stack Developer and Builder. Main project: Warpaith Software." width="720">
 
 <br>
 
