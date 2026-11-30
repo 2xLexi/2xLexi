@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=js,nextjs,nodejs,postgres,vercel,git&theme=dark" alt="Stack">
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,py,lua,js,nextjs,nodejs,postgres,vercel,git&theme=dark" alt="Stack">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=70&color=0:ffb6a8,100:fa8072&section=footer" alt="" width="100%">
 
