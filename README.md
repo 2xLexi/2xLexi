@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="assets/card-terminal.svg" alt="2xLexi: Full-Stack Developer · Builder" width="720">
+<img src="assets/card-terminal.svg?v=2" alt="2xLexi: Full-Stack Developer · Builder" width="720">
 
 <br>
 
