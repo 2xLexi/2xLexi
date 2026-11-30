@@ -6,15 +6,15 @@
 <img src="https://img.shields.io/badge/Discord-2xLexi-fa8072?style=flat-square&logo=discord&logoColor=white" alt="Discord">
 <img src="https://komarev.com/ghpvc/?username=2xLexi&label=Views&color=fa8072&style=flat-square" alt="Profile views">
 
-<br><br>
+<br>
 
-<img src="assets/card.svg" alt="2xLexi: Full-Stack Developer · Builder" width="720">
+<img src="assets/card-terminal.svg" alt="2xLexi: Full-Stack Developer · Builder" width="720">
 
 <br>
 
 <img src="assets/warpaith-project.svg" alt="Main project: Warpaith Software" width="720">
 
-<br><br>
+<br>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,py,lua,js,nextjs,nodejs,postgres,vercel,git&theme=dark" alt="Stack">
 
