@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="assets/warpaith.svg" alt="Main project: Warpaith Software" width="720">
+<img src="assets/warpaith-project.svg" alt="Main project: Warpaith Software" width="720">
 
 <br><br>
 
