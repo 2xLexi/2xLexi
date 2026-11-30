@@ -42,7 +42,7 @@ def fetch():
     return total, f"{created.strftime('%b')} {created.day}, {created.year} - Present"
 
 def render(t, total, since, logo_b64):
-    cursor_x = round(36 + len(f"$ discord → {DISCORD}") * 10.9)
+    cursor_x = round(36 + len(f"$ discord → {DISCORD}") * 10.9 + len(DISCORD) * 1.5 + 4)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="720" height="284" viewBox="0 0 720 284" role="img" aria-label="{LOGIN}, Full-Stack Developer and Builder. Discord {DISCORD}. {total:,} total contributions, {since}. Main project: Warpaith Software.">
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
@@ -67,7 +67,7 @@ def render(t, total, since, logo_b64):
     <text x="36" y="96" fill="{t['strong']}" font-weight="700" font-size="20">{LOGIN}</text>
     <text x="36" y="124"><tspan fill="{t['prompt']}">$</tspan><tspan fill="{t['cmd']}"> role</tspan></text>
     <text x="36" y="148" fill="{t['strong']}">Full-Stack Developer · Builder</text>
-    <text x="36" y="176"><tspan fill="{t['prompt']}">$</tspan><tspan fill="{t['cmd']}"> discord</tspan><tspan fill="{t['accent']}"> → {DISCORD}</tspan></text>
+    <text x="36" y="176"><tspan fill="{t['prompt']}">$</tspan><tspan fill="{t['cmd']}"> discord</tspan><tspan fill="{t['accent']}"> → </tspan><tspan fill="{t['accent']}" font-weight="700" letter-spacing="1.5">{DISCORD}</tspan></text>
     <rect x="{cursor_x}" y="162" width="10" height="19" fill="#fa8072">
       <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
